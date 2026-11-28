@@ -55,7 +55,8 @@
   color: #a5b4fc;
 }
 
-.about-hero h1 {
+.about-hero h1,
+.about-hero h2 {
   margin: 0.5rem 0 1rem;
   color: #fff;
   font: 700 clamp(2.5rem, 6vw, 4rem)/1.1 Poppins, sans-serif;
